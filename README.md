@@ -17,3 +17,5 @@ NeuroNest uses customizable focus sessions, reminders, and progress tracking to 
 -  **Daily Goals:** Helps users set and track productivity goals.
 -  **Progress Tracker:** Displays completed focus sessions and daily progress.
 -  **Distraction-Free Mode:** Encourages uninterrupted study and work sessions.
+-  ## Created By
+Aditya Hegde
